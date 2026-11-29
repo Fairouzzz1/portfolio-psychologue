@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Site de démonstration fictif de Camille Moreau, psychologue à Lyon. Informations à personnaliser avant publication.">
+  <meta name="description" content="Site de démonstration fictif de Camille Moreau, psychologue clinicienne pour adultes à Lyon. Informations à personnaliser avant publication.">
   <meta name="theme-color" content="#f4f8fb">
-  <title>Camille Moreau — Psychologue Clinicienne </title>
+  <title>Camille Moreau — Psychologue clinicienne</title>
   <style>
     :root {
       color-scheme: light;
@@ -39,12 +39,12 @@
     nav ul { display: flex; align-items: center; gap: clamp(.8rem, 2.2vw, 1.7rem); margin: 0; padding: 0; list-style: none; }
     nav a { color: #405868; text-decoration: none; font-size: .92rem; }
     nav a:hover { color: var(--blue-dark); }
-    .button { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px; padding: .75rem 1.25rem; border: 1px solid transparent; border-radius: 999px; background: var(--blue-dark); color: var(--white); text-decoration: none; font-weight: 650; transition: background .2s, transform .2s; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px; padding: .75rem 1.25rem; border: 1px solid transparent; border-radius: 999px; background: var(--blue-dark); color: var(--white); font-weight: 650; text-decoration: none; transition: background .2s ease, transform .2s ease; }
     .button:hover { background: var(--navy); transform: translateY(-1px); }
     .button.secondary { border-color: var(--line); background: var(--white); color: var(--navy); }
     .button.secondary:hover { background: var(--pale); }
     .hero { position: relative; overflow: hidden; padding: clamp(4rem, 9vw, 7.5rem) 0; }
-    .hero::after { position: absolute; top: 2rem; right: -9rem; width: 34rem; height: 34rem; border: 1px solid #dce9f0; border-radius: 50%; content: ""; box-shadow: 0 0 0 45px rgb(220 233 240 / 30%), 0 0 0 90px rgb(220 233 240 / 18%); pointer-events: none; }
+    .hero::after { position: absolute; top: 2rem; right: -9rem; width: 34rem; height: 34rem; border: 1px solid #dce9f0; border-radius: 50%; content: ""; box-shadow: 0 0 0 45px rgb(220 233 240 / 30%), 0 0 0 90px rgb(220 233 240 / 18%); }
     .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: clamp(2rem, 7vw, 6rem); }
     .eyebrow { margin: 0 0 .8rem; color: var(--blue-dark); font-size: .8rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
     h1, h2, h3 { color: var(--navy); font-family: Georgia, "Times New Roman", serif; line-height: 1.2; }
@@ -54,7 +54,7 @@
     .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.8rem; }
     .hero-note { display: flex; align-items: center; gap: .6rem; margin-top: 1.2rem; color: var(--muted); font-size: .88rem; }
     .hero-art { position: relative; display: grid; min-height: 370px; place-items: center; }
-    .portrait-card { position: relative; display: flex; width: min(100%, 340px); min-height: 390px; align-items: flex-end; justify-content: center; overflow: hidden; border-radius: 48% 48% 26px 26px; background: linear-gradient(155deg, #dceaf1, #b9d1df); box-shadow: var(--shadow); }
+    .portrait-card { position: relative; display: flex; width: min(100%, 340px); min-height: 390px; align-items: flex-end; justify-content: center; overflow: hidden; border-radius: 48% 48% 26px 26px; background: #dce9f0; }
     .portrait-card::before { position: absolute; top: 55px; width: 175px; height: 175px; border-radius: 50%; background: #f1dfd1; content: ""; }
     .portrait-card::after { position: absolute; bottom: -100px; width: 285px; height: 300px; border-radius: 48% 48% 0 0; background: #5c829a; content: ""; }
     .portrait-label { position: relative; z-index: 1; margin: 0 0 1.2rem; padding: .55rem .9rem; border-radius: 999px; background: rgb(255 255 255 / 90%); color: var(--navy); font-size: .82rem; }
@@ -69,7 +69,7 @@
     .quote-card p { margin: 1rem 0 0; color: var(--muted); font-size: .9rem; }
     .about-text h2 { margin: 0 0 1rem; font-size: clamp(2rem, 4vw, 2.7rem); font-weight: 500; }
     .about-text p { color: #526977; }
-    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.15rem; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.15rem; }
     .card { padding: 1.7rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); box-shadow: 0 8px 26px rgb(34 68 91 / 4%); }
     .icon { display: grid; width: 48px; height: 48px; place-items: center; margin-bottom: 1.2rem; border-radius: 15px; background: var(--pale); color: var(--blue-dark); font-size: 1.25rem; }
     .card h3 { margin: 0 0 .65rem; font-size: 1.28rem; }
@@ -77,7 +77,7 @@
     .soft-section { background: #edf4f8; }
     .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; counter-reset: step; }
     .step { position: relative; padding-top: 3.6rem; counter-increment: step; }
-    .step::before { position: absolute; top: 0; left: 0; display: grid; width: 42px; height: 42px; place-items: center; border-radius: 50%; background: var(--white); color: var(--blue-dark); content: "0" counter(step); font-weight: 750; }
+    .step::before { position: absolute; top: 0; left: 0; display: grid; width: 42px; height: 42px; place-items: center; border-radius: 50%; background: var(--white); color: var(--blue-dark); content: counter(step); font-weight: 700; }
     .step h3 { margin: .2rem 0 .6rem; font-size: 1.25rem; }
     .step p { margin: 0; color: var(--muted); }
     .quote-section { text-align: center; }
@@ -150,12 +150,12 @@
         <div>
           <p class="eyebrow">Un espace pour vous écouter</p>
           <h1>Avancer à votre rythme, <em>en confiance.</em></h1>
-          <p class="hero-copy">Je vous accueille dans un cadre bienveillant et confidentiel pour traverser les périodes de doute, mieux comprendre vos émotions et trouver vos propres ressources.</p>
+          <p class="hero-copy">Psychologue clinicienne, je propose aux adultes un accompagnement psychologique dans un espace d’écoute, de bienveillance et de confidentialité, au cabinet.</p>
           <div class="actions">
             <a class="button" href="#contact">Échanger sur votre situation <span aria-hidden="true">→</span></a>
             <a class="button secondary" href="#approche">Découvrir mon approche</a>
           </div>
-          <p class="hero-note"><span aria-hidden="true">◷</span> Consultations sur rendez-vous · En cabinet et en visio</p>
+          <p class="hero-note"><span aria-hidden="true">◷</span> Adultes · Cabinet libéral · Sur rendez-vous</p>
         </div>
         <div class="hero-art" aria-label="Illustration abstraite, portrait non représentatif">
           <div class="portrait-card"><p class="portrait-label">Une écoute attentive, sans jugement</p></div>
@@ -173,9 +173,9 @@
         <div class="about-text">
           <p class="eyebrow">Quelques mots sur moi</p>
           <h2>Un accompagnement qui vous ressemble</h2>
-          <p>Je suis Camille Moreau, psychologue (profil fictif), et je propose un espace de parole où chacun·e peut déposer ce qu’il ou elle traverse, sans avoir à tout expliquer parfaitement.</p>
-          <p>Mon rôle est de vous accompagner avec respect et douceur, en tenant compte de votre histoire, de vos besoins et de votre rythme. Nous construisons ensemble un cadre adapté à votre demande.</p>
-          <p><strong>Formation :</strong> Master de psychologie · Université fictive de Lyon (à remplacer par vos informations réelles).</p>
+          <p>Psychologue clinicienne, diplômée d’un Master de Psychologie clinique et psychopathologie empirique et cognitivo-comportementale, je propose un accompagnement psychologique destiné aux adultes.</p>
+          <p>Je vous accueille dans un espace d’écoute, de bienveillance et de confidentialité, où vous pourrez déposer vos difficultés, mieux comprendre votre fonctionnement psychologique et avancer à votre rythme.</p>
+          <p><strong>Formation :</strong> Master de Psychologie clinique et psychopathologie empirique et cognitivo-comportementale.</p>
         </div>
       </div>
     </section>
@@ -184,13 +184,15 @@
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow">Comment puis-je vous aider ?</p>
-          <h2>Un espace pour différentes étapes de vie</h2>
-          <p>Quelques exemples de motifs de consultation. Chaque situation est singulière et nous en parlons ensemble lors d’un premier échange.</p>
+          <h2>Des motifs de consultation variés</h2>
+          <p>J’accompagne les adultes pour différents motifs relevant de la psychologie clinique. Cette liste présente des domaines d’intérêt et ne constitue pas une revendication de spécialisations non attestées.</p>
         </div>
         <div class="cards">
-          <article class="card"><div class="icon" aria-hidden="true">☁</div><h3>Anxiété et stress</h3><p>Apprivoiser les inquiétudes, la pression du quotidien ou une période de surcharge émotionnelle.</p></article>
-          <article class="card"><div class="icon" aria-hidden="true">♡</div><h3>Émotions et confiance en soi</h3><p>Mieux comprendre ce que vous ressentez et développer une relation plus sereine avec vous-même.</p></article>
-          <article class="card"><div class="icon" aria-hidden="true">✦</div><h3>Transitions de vie</h3><p>Être accompagné·e lors d’un changement, d’une séparation, d’un deuil ou d’une étape importante.</p></article>
+          <article class="card"><div class="icon" aria-hidden="true">☁</div><h3>Anxiété</h3><p>Trouble anxieux généralisé, attaques de panique, anxiété sociale ou inquiétudes et stress au quotidien.</p></article>
+          <article class="card"><div class="icon" aria-hidden="true">♡</div><h3>Humeur et dépression</h3><p>Un espace pour parler des difficultés liées aux troubles dépressifs et mieux comprendre ce que vous traversez.</p></article>
+          <article class="card"><div class="icon" aria-hidden="true">✦</div><h3>TDAH chez l’adulte</h3><p>Un accompagnement autour des difficultés et des questionnements associés au TDAH à l’âge adulte.</p></article>
+          <article class="card"><div class="icon" aria-hidden="true">◉</div><h3>Régulation émotionnelle et estime de soi</h3><p>Mieux comprendre vos émotions et développer une relation à vous-même plus sereine.</p></article>
+          <article class="card"><div class="icon" aria-hidden="true">＋</div><h3>Autres difficultés psychologiques</h3><p>D’autres motifs relevant de la psychologie clinique peuvent être abordés avec prudence, au cas par cas, hors troubles psychotiques.</p></article>
         </div>
       </div>
     </section>
@@ -199,13 +201,16 @@
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow">À votre rythme</p>
-          <h2>Comment se déroule l’accompagnement ?</h2>
-          <p>Un cadre clair et chaleureux, que nous ajustons en fonction de ce qui vous convient.</p>
+          <h2>Une approche adaptée à votre situation</h2>
+          <p>Un cadre clair et chaleureux, que nous ajustons en fonction de vos besoins et des difficultés rencontrées.</p>
         </div>
         <div class="steps">
-          <article class="step"><h3>Un premier échange</h3><p>Vous me partagez ce qui vous amène et vos questions. Nous voyons ensemble si ma manière de travailler vous correspond.</p></article>
-          <article class="step"><h3>Un espace à vous</h3><p>Les séances sont un temps de parole confidentiel, sans jugement. Nous avançons au rythme qui vous semble juste.</p></article>
-          <article class="step"><h3>Un chemin construit ensemble</h3><p>Nous faisons régulièrement le point sur vos besoins et sur la façon dont l’accompagnement vous aide.</p></article>
+          <article class="step"><h3>Comprendre vos difficultés</h3><p>Nous prenons le temps de faire le point sur ce qui vous amène, votre fonctionnement et votre situation.</p></article>
+          <article class="step"><h3>Identifier les mécanismes</h3><p>L’accompagnement aide à repérer les mécanismes qui entretiennent les difficultés et à mieux comprendre ce qui se joue.</p></article>
+          <article class="step"><h3>Développer vos ressources</h3><p>Nous avançons à votre rythme pour mobiliser des ressources et des outils adaptés à votre situation.</p></article>
+        </div>
+        <div class="about-text" style="max-width:800px;margin:3rem auto 0">
+          <p>Mon approche s’appuie sur les connaissances en psychopathologie clinique et sur les thérapies cognitivo-comportementales (TCC). Selon les besoins et les difficultés rencontrées, je peux également m’appuyer sur certains outils issus de la thérapie d’acceptation et d’engagement (ACT), une approche appartenant à la troisième vague des thérapies cognitivo-comportementales.</p>
         </div>
       </div>
     </section>
@@ -229,7 +234,7 @@
           <div class="contact-item"><strong>Cabinet (adresse fictive)</strong>12 rue des Tilleuls, 69002 Lyon</div>
           <div class="contact-item"><strong>Courriel (à remplacer)</strong><a href="mailto:bonjour@example.com">bonjour@example.com</a></div>
           <div class="contact-item"><strong>Disponibilités indicatives</strong>Du lundi au vendredi, sur rendez-vous</div>
-          <div class="contact-item"><strong>Consultations</strong>En cabinet · En visioconférence</div>
+          <div class="contact-item"><strong>Consultations</strong>Adultes · En cabinet libéral</div>
         </div>
       </div>
     </section>
